@@ -1,0 +1,15 @@
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\bin\Debug\net10.0\Fiche_Héros.exe
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\bin\Debug\net10.0\Fiche_Héros.deps.json
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\bin\Debug\net10.0\Fiche_Héros.runtimeconfig.json
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\bin\Debug\net10.0\Fiche_Héros.dll
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\bin\Debug\net10.0\Fiche_Héros.pdb
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.AssemblyInfoInputs.cache
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.AssemblyInfo.cs
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.csproj.CoreCompileInputs.cache
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.dll
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\refint\Fiche_Héros.dll
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.pdb
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_Héros.genruntimeconfig.cache
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\ref\Fiche_Héros.dll
+C:\Users\esart\source\repos\Fiche_Héros\Fiche_Héros\obj\Debug\net10.0\Fiche_H_.1C6B5F0A.Up2Date

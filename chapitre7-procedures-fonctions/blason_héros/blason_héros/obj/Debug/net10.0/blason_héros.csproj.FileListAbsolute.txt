@@ -1,0 +1,15 @@
+C:\Users\esart\source\repos\blason_héros\blason_héros\bin\Debug\net10.0\blason_héros.exe
+C:\Users\esart\source\repos\blason_héros\blason_héros\bin\Debug\net10.0\blason_héros.deps.json
+C:\Users\esart\source\repos\blason_héros\blason_héros\bin\Debug\net10.0\blason_héros.runtimeconfig.json
+C:\Users\esart\source\repos\blason_héros\blason_héros\bin\Debug\net10.0\blason_héros.dll
+C:\Users\esart\source\repos\blason_héros\blason_héros\bin\Debug\net10.0\blason_héros.pdb
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.AssemblyInfoInputs.cache
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.AssemblyInfo.cs
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.csproj.CoreCompileInputs.cache
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.dll
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\refint\blason_héros.dll
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.pdb
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_héros.genruntimeconfig.cache
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\ref\blason_héros.dll
+C:\Users\esart\source\repos\blason_héros\blason_héros\obj\Debug\net10.0\blason_h.607C8A6E.Up2Date

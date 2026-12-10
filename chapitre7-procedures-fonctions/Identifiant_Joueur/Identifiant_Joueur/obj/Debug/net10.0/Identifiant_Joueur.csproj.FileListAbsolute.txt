@@ -1,0 +1,15 @@
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\bin\Debug\net10.0\Identifiant_Joueur.exe
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\bin\Debug\net10.0\Identifiant_Joueur.deps.json
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\bin\Debug\net10.0\Identifiant_Joueur.runtimeconfig.json
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\bin\Debug\net10.0\Identifiant_Joueur.dll
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\bin\Debug\net10.0\Identifiant_Joueur.pdb
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.AssemblyInfoInputs.cache
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.AssemblyInfo.cs
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.csproj.CoreCompileInputs.cache
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.dll
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\refint\Identifiant_Joueur.dll
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.pdb
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifiant_Joueur.genruntimeconfig.cache
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\ref\Identifiant_Joueur.dll
+C:\Users\esart\source\repos\Identifiant_Joueur\Identifiant_Joueur\obj\Debug\net10.0\Identifi.D80C9092.Up2Date

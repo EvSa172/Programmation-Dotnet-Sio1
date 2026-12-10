@@ -1,0 +1,15 @@
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.exe
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.deps.json
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.runtimeconfig.json
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.dll
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.pdb
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.AssemblyInfoInputs.cache
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.AssemblyInfo.cs
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.csproj.CoreCompileInputs.cache
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.dll
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\refint\QueteFonctions.dll
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.pdb
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.genruntimeconfig.cache
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\ref\QueteFonctions.dll
+C:\Users\esart\source\repos\QueteFonctions\QueteFonctions\obj\Debug\net10.0\QueteFon.52A76F04.Up2Date

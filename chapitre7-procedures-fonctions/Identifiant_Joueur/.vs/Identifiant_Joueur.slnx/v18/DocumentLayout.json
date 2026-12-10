@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\esart\\source\\repos\\Identifiant_Joueur\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FFE0EE8-4960-4E82-ABFE-68097623F661}|Identifiant_Joueur\\Identifiant_Joueur.csproj|c:\\users\\esart\\source\\repos\\identifiant_joueur\\identifiant_joueur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FFE0EE8-4960-4E82-ABFE-68097623F661}|Identifiant_Joueur\\Identifiant_Joueur.csproj|solutionrelative:identifiant_joueur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\esart\\source\\repos\\Identifiant_Joueur\\Identifiant_Joueur\\Program.cs",
+              "RelativeDocumentMoniker": "Identifiant_Joueur\\Program.cs",
+              "ToolTip": "C:\\Users\\esart\\source\\repos\\Identifiant_Joueur\\Identifiant_Joueur\\Program.cs",
+              "RelativeToolTip": "Identifiant_Joueur\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T15:06:32.449Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
