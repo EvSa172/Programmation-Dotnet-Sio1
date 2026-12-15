@@ -4,17 +4,24 @@ namespace Puissance4
 {
     internal class Program
     {
+
+       /* static int NextPlayer(int player)
+        {
+
+        }*/
         static void DisplayGame(int[,] tab)
         {
             int nbLignes = tab.GetLength(0);
             int nbColonnes = tab.GetLength(1);
 
+            // Ligne qui sépare le haut 
             for (int j = 0; j < nbColonnes; j++)
             {
-                Console.WriteLine("+---");
+                Console.Write("+---");
             }
             Console.WriteLine("+");
 
+            // Parcours les lignes et colonnes 
             for (int i = 0; i < nbLignes; i++)
             {
                 for (int j = 0; j < nbColonnes; j++)
@@ -23,6 +30,7 @@ namespace Puissance4
                 }
                 Console.WriteLine("|");
 
+                // Séparation des lignes sous les lignes de chaque case
                 for (int j = 0; j < nbColonnes; j++)
                 {
                     Console.Write("+---");
@@ -30,6 +38,7 @@ namespace Puissance4
                 Console.WriteLine("+");
             }
 
+            // Numéro des colonnes en bas (1 à 7)
             for (int j = 0; j < nbColonnes; j++)
             {
                 Console.Write("  " + (j + 1) + " ");
@@ -85,7 +94,17 @@ namespace Puissance4
             Console.WriteLine("Joueur 1 : [" + PlayerToChar(1) + "]");
             Console.WriteLine("Joueur 2 : [" + PlayerToChar(2) + "]");
             */
-            // -- TEST Etape 3 : Display Game 
+            // -- TEST Etape 3 : Display Game ---
+            int[,] gameTab =
+            {
+                { 0, 0, 0, 0, 0, 0, 0 },
+                { 0, 0, 0, 0, 0, 0, 0 },
+                { 0, 0, 0, 2, 0, 1, 0 },
+                { 0, 0, 1, 1, 2, 1, 0 },
+                { 0, 0, 2, 2, 1, 2, 0 },
+                { 0, 1, 2, 1, 2, 1, 2 }
+            };
+            DisplayGame(gameTab);
             
 
             
